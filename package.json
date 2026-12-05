@@ -85,7 +85,7 @@
     "test-data-bot": "^0.8.0",
     "webpack": "^4.44.2",
     "webpack-cli": "^3.3.12",
-    "webpack-dev-server": "^3.11.0"
+    "webpack-dev-server": "^6.1.0"
   },
   "dependencies": {
     "@emotion/core": "^10.0.27",
